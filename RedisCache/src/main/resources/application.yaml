@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: RedisCache
+
+  data:
+    redis:
+      port: 6380
+      host: localhost
+      username: ${REDIS_USER}
+      password: ${REDIS_USER_PASSWORD}
+      database: 0 #default one
+
+#  Only needed for automatic caching through @Cacheable, @CachePut etc...
+#  It tells Spring explicitly that we're using redis for caching
+#  Not needed for manual caching with redis template
+  cache:
+    type: redis
+
+  caching:
+    ttl: 10 #minutes

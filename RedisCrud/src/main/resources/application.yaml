@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: RedisCrud
+
+  data:
+    redis:
+      port: 6380
+      host: localhost
+      username: ${REDIS_USER}
+      password: ${REDIS_USER_PASSWORD}
+      database: 0 #default one
